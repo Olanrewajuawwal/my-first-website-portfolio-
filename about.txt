@@ -1,1 +1,2 @@
 Hi! I am learning Git and basic web development. This file is a short description about me.Started learning Devops cause of my interest in technology, and curiousity of how lines of codes solve basics and complex human problems.
+i am excited to practice version control and track my project using Git
